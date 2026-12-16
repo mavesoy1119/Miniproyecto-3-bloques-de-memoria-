@@ -1,0 +1,73 @@
+.raiz {
+    -fx-font-size: 13px;
+    -fx-background-color: white;
+}
+
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.boton-principal {
+    -fx-background-color: #9b1b3f;
+    -fx-text-fill: white;
+}
+
+.barra-estado {
+    -fx-background-color: #f6eff2;
+    -fx-padding: 8px;
+}
+
+/* Bloques del tablero */
+.bloque {
+    -fx-min-width: 72px;
+    -fx-min-height: 62px;
+    -fx-pref-width: 72px;
+    -fx-pref-height: 62px;
+    -fx-font-size: 24px;
+    -fx-font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", "System";
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+}
+
+.bloque-oculto {
+    -fx-background-color: #f6eff2;
+    -fx-border-color: #d9cdd2;
+    -fx-text-fill: #666666;
+}
+
+.bloque-volteado {
+    -fx-background-color: #fbe7ee;
+    -fx-border-color: #9b1b3f;
+    -fx-text-fill: #9b1b3f;
+}
+
+.bloque-emparejado {
+    -fx-background-color: #e3f4ec;
+    -fx-border-color: #b7dcc8;
+    -fx-text-fill: #222222;
+}
+
+.leyenda {
+    -fx-font-size: 11px;
+    -fx-text-fill: #666666;
+}
+
+.leyenda-volteado {
+    -fx-text-fill: #9b1b3f;
+}
+
+.leyenda-emparejado {
+    -fx-text-fill: #1e8449;
+}
+
+.mensaje-error {
+    -fx-text-fill: #c0392b;
+}
+
+.mensaje-logro {
+    -fx-text-fill: #1e8449;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}

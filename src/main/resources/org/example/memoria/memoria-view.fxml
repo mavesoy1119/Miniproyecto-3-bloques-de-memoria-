@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.memoria.controller.MemoriaController"
+      fx:id="raiz" spacing="12.0" prefWidth="640.0" styleClass="raiz"
+      stylesheets="@estilos.css">
+    <padding>
+        <Insets top="16.0" right="20.0" bottom="16.0" left="20.0"/>
+    </padding>
+
+    <Label text="Bloques de memoria" styleClass="titulo"/>
+
+    <HBox spacing="8.0" alignment="CENTER_LEFT">
+        <Label text="Nivel"/>
+        <ComboBox fx:id="cmbNivel" prefWidth="130.0"/>
+        <Button fx:id="btnNuevaPartida" text="Nueva partida" styleClass="boton-principal"
+                onAction="#onNuevaPartida"/>
+        <Button fx:id="btnGuardar" text="Guardar partida" onAction="#onGuardarPartida"/>
+        <Button fx:id="btnContinuar" text="Continuar partida" onAction="#onContinuarPartida"/>
+    </HBox>
+
+    <Separator/>
+
+    <Label fx:id="lblEstado" styleClass="barra-estado" maxWidth="Infinity" alignment="CENTER"/>
+    <Label fx:id="lblMensaje" maxWidth="Infinity" alignment="CENTER" wrapText="true"/>
+
+    <GridPane fx:id="gridTablero" hgap="10.0" vgap="10.0" alignment="CENTER" minHeight="180.0"/>
+
+    <HBox spacing="16.0" alignment="CENTER" styleClass="leyenda">
+        <Label text="?  Oculto"/>
+        <Label text="◆  Volteado" styleClass="leyenda-volteado"/>
+        <Label text="✓  Emparejado" styleClass="leyenda-emparejado"/>
+    </HBox>
+</VBox>
