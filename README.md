@@ -14,7 +14,7 @@ Juego de memoria para un jugador en **Java y JavaFX**. El tablero tiene bloques 
 
 ## Informe final
 
-📄 **[Consultar informe final del Miniproyecto 3](docs/evidencias/Informe-final.pdf)**
+📄 **[Consultar informe final del Miniproyecto 3](docs/Informe-final.pdf)**
 
 ## Requisitos
 
@@ -125,6 +125,6 @@ src/main/resources/org/example/memoria/
 
 ## Documentación
 
-- 📄 [Informe final del Miniproyecto 3 (PDF)](docs/evidencias/Informe-final.pdf)
+- 📄 [Informe final del Miniproyecto 3 (PDF)](docs/Informe-final.pdf)
 - [Diagrama UML de clases](docs/uml_clases.md)
 - [Pruebas en la interfaz](docs/pruebas.md)
